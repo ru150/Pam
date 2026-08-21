@@ -4,11 +4,12 @@ const estilo = StyleSheet.create({
   box: {
     backgroundColor: '#000',
     alignItems: 'center',
-    justifyContent: 'space-between'
+    padding: 10,
   },
   texto:{
     fontSize: 28,
-    padding: 10,
     color: '#61dafb'
   }
 });
+
+export default estilo;
